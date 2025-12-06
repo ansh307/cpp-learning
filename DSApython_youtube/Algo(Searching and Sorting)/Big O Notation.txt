@@ -1,0 +1,3 @@
+Selection sort  = O(n^2).
+quick sort = O(n log n) (BEST CASE)  || O(n^2) (WORST CASE)
+merge sort = O(n log n)

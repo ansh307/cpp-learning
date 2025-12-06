@@ -1,0 +1,76 @@
+### DSA
+ 
+# algorithmic thinking 
+
+Algorithn is a set if steps for completing a task (specfic order matters).
+Clearly defined problem statment, input and output.
+
+# efficieny:
+    time complexity
+    space complexity 
+
+
+Big O : - Theoretical defined of the complexity of an algorithm
+            as a funtion of the size.
+        - Algorithm performs in worst case senerio.
+
+# linear search
+    time complexity : O(n)
+# Binary search
+    time complexity :  O(log n) worst case senerio
+                     log2 of n + 1 ( number of times to search )
+
+
+quadratic runtime 
+    O(n^2)  - 2 loops
+
+Cubic runtime 
+    O(n^3) - 3 loops
+
+Quasilinear runtimes
+    O(n log n) - 2 loops with log n complexity
+    example - merge sort
+
+Polynomial runtime 
+    O(n^K) - K is a constant
+
+Exponential runtime 
+    O(X^n) - X to the power of n
+    example - brute force lock with codes , password ,
+
+factorial / combinatorial runtime
+    O(n!) - n factorial
+    exapmle - travelling salemans 
+
+
+Recursive algorithm - must have a ending condition
+Recursive depth - the number of recurrences
+
+python - Iteration best option
+python - recursion best option when dealing with tree or graph data structures.
+
+
+# Space complexity
+
+iterative function - example binary search algorithm : O(n) runs in constant space 
+
+Effect of recursive function - needs more  space 
+                               example binary search with recursion : O(log n)
+
+
+### Data structures
+
+Data structure - a data storage format
+
+in Array on appending elements memory increases by 0,4,8,16,25,35 (resizing array)
+Ammortized constant space complexity - append
+
+Arrays are good for accessing , reading values at constant time
+Arrays are bad for inserting , deleting values 
+
+linked list - data and a reference to next node
+              head and tail
+            
+singly linked list - data and a reference
+double linked list - data and a reference 
+
